@@ -1,7 +1,7 @@
 {
   "name": "avana-nanban-legal-tax",
-  "version": "1.7.0",
-  "description": "Avana Nanban Live Legal, Tax & Business OS: 36-State Indian Stamp Duty & Sec 194-IA TDS calculator, SRO Rule 17/18/55A pre-scrutiny, CBDT/GST circulars, TrueMargin OS Profit Reality & Stress Test, WriteTrue OS & Books OS.",
+  "version": "1.8.0",
+  "description": "Avana Nanban Live Legal, Tax & Business OS (14 stateless tools): 36-State Indian Stamp Duty & Sec 194-IA TDS, SRO Rule 17/18/55A Pre-Scrutiny, CBDT/GST Circulars, TrueMargin OS Profit Reality, WriteTrue OS Authenticity, Avana Books GST Invoice, Engineer PWD Valuation, Advocate Limitation Act, Global/NRI Property & Sec 195 TDS, Payroll EPF/ESIC, Enterprise CLM Audit, and LifeOS Trackers.",
   "mcpServers": {
     "avana-nanban": {
       "httpUrl": "https://avanananban.com/api/mcp"
