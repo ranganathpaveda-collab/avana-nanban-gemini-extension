@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "com.avanananban/legal-tax-business-os",
+  "description": "14 live stateless Indian & Global Legal, Tax, Stamp Duty, SRO Compliance, TrueMargin Profit, WriteTrue, Books GST, Valuation, Payroll & CLM MCP tools (0-day retention).",
+  "version": "1.8.0",
+  "repository": {
+    "url": "https://github.com/ranganathpaveda-collab/avana-nanban-gemini-extension",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "transport_type": "streamable-http",
+      "url": "https://avanananban.com/api/mcp",
+      "headers": [
+        {
+          "name": "x-avana-api-key",
+          "description": "Optional enterprise API key for 100-25,000 calls/mo (leave blank for 20 free calls/day)",
+          "is_required": false,
+          "is_secret": true
+        }
+      ]
+    }
+  ]
+}

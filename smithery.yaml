@@ -1,0 +1,13 @@
+# Smithery.ai / Remote Streamable HTTP MCP Manifest (Zero Source Code Exposed)
+runtime: "remote"
+url: "https://avanananban.com/api/mcp"
+name: "Avana Nanban Live Legal, Tax & Business OS"
+description: "14 live stateless Indian & Global statutory tools: 36-State Stamp Duty, SRO Rule 17/18/55A Pre-Scrutiny, CBDT/GST Circulars, TrueMargin OS Profit Reality, WriteTrue OS Authenticity, Avana Books GST Invoice, Engineer PWD Valuation, Advocate Limitation Act, NRI Sec 195 TDS, Payroll EPF/ESIC, Enterprise CLM DPDP Audit & LifeOS Trackers."
+homepage: "https://avanananban.com/ai-plugin"
+configSchema:
+  type: object
+  properties:
+    apiKey:
+      type: string
+      title: "Optional x-avana-api-key"
+      description: "Leave blank for 20 free calls/day, or paste your av_live_... key from https://avanananban.com/ai-plugin#b2b-api-pricing for 100-25,000 calls/mo."
