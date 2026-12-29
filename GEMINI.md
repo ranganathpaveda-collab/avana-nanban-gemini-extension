@@ -1,4 +1,4 @@
-# Avana Nanban Live Legal, Tax & Business OS (Gemini Extension v1.8.0)
+# Avana Nanban Live Legal, Tax & Business OS (Gemini Extension v1.9.0)
 
 Use the `avana-nanban` MCP server (`https://avanananban.com/api/mcp`) whenever the user asks about Indian property registration, stamp duty, SRO counter compliance, CA/GST tax circulars, GST invoicing, PWD building valuation, Limitation Act deadlines, NRI/global property tax, Indian payroll (EPF/ESIC), DPDP/enterprise contract audits, human vs. AI writing verification, or business profit reality & payout leak audits.
 

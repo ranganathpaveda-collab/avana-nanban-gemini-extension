@@ -1,4 +1,4 @@
-# Avana Nanban Live Legal, Tax & Business OS — Google Gemini Extension (v1.8.0)
+# Avana Nanban Live Legal, Tax & Business OS — Google Gemini Extension (v1.9.0)
 
 Connect **Avana Nanban Live Legal, Tax & Business OS** (**14 live stateless tools**) directly to **Google Gemini CLI**, **Antigravity**, **Vertex AI Agent Builder**, and **MCP-compatible agents** with zero authentication and 0-day stateless retention.
 
@@ -9,7 +9,9 @@ gemini extensions install https://github.com/ranganathpaveda-collab/avana-nanban
 
 ## Live Endpoints & Interactive Module Selector
 - **Interactive Module Selector & Live Tester:** `https://avanananban.com/ai-plugin`
-- **MCP Streamable HTTP Server (`v1.8.0`):** `https://avanananban.com/api/mcp`
+- **MCP Streamable HTTP Server (`v1.9.0`):** `https://avanananban.com/api/mcp`
+- **npm MCP CLI & SDK (`v1.1.0`):** `npx -y avana-nanban-mcp` (`https://www.npmjs.com/package/avana-nanban-mcp`)
+- **Postman Collection (`v2.2.0` — 17 Endpoints):** `https://avanananban.com/downloads/avana-nanban-v22-postman-collection.json`
 - **Google A2A Agent Card:** `https://avanananban.com/.well-known/agent.json`
 - **Google Gemini / Vertex AI OpenAPI 3.1 Spec:** `https://avanananban.com/.well-known/openapi-gemini.json`
 - **Privacy Policy & Data Retention Schedule:** `https://avanananban.com/privacy`
